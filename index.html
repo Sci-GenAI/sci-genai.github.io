@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101414">
+  <meta name="description" content="SciGenAI is an open community for the people, papers, and projects advancing AI for science.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <title>SciGenAI · Open AI for Science</title>
+</head>
+<body>
+  <header>
+    <div class="shell masthead">
+      <a class="brand" href="/" aria-label="SciGenAI home"><img src="mark.svg" width="40" height="40" alt=""><span>SciGenAI</span></a>
+      <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#community">Community</a><a href="https://github.com/Sci-GenAI">GitHub</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="intro">
+      <div class="intro">
+        <p class="kicker">AN OPEN AI FOR SCIENCE COMMUNITY</p>
+        <h1 id="intro">Better questions.<br><em>Open science.</em></h1>
+        <p>Follow research across disciplines, find the tools behind it, and work with others who are bringing AI into science.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore our projects</a><a class="button ghost" href="#community">Find the community</a></div>
+      </div>
+      <figure class="emblem">
+        <svg viewBox="0 0 540 450" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#9dbdb43a"></path></pattern>
+            <radialGradient id="fade"><stop stop-color="#fff"></stop><stop offset="1" stop-color="#fff" stop-opacity="0"></stop></radialGradient>
+            <mask id="fade-grid"><rect width="540" height="450" fill="url(#fade)"></rect></mask>
+            <linearGradient id="line"><stop stop-color="#edaf96"></stop><stop offset=".65" stop-color="#a7d4c0"></stop><stop offset="1" stop-color="#5e8c85"></stop></linearGradient>
+          </defs>
+          <rect width="540" height="450" fill="url(#grid)" mask="url(#fade-grid)"></rect>
+          <g fill="none" stroke="#86b5a5" opacity=".27">
+            <circle cx="270" cy="226" r="155"></circle><circle cx="270" cy="226" r="178" stroke-dasharray="1 8" stroke-linecap="round"></circle>
+            <path d="M270 34v385M62 226h416" stroke-dasharray="4 8"></path>
+          </g>
+          <g class="orbital-slow" fill="none" stroke="url(#line)">
+            <ellipse cx="270" cy="226" rx="184" ry="69" transform="rotate(34 270 226)"></ellipse>
+            <ellipse cx="270" cy="226" rx="184" ry="69" transform="rotate(-34 270 226)" opacity=".65"></ellipse>
+            <ellipse cx="270" cy="226" rx="160" ry="64" transform="rotate(90 270 226)" opacity=".55"></ellipse>
+            <circle cx="382" cy="327" r="6" fill="#e5a990"></circle><circle cx="405" cy="136" r="4" fill="#b5dec9"></circle><circle cx="211" cy="101" r="4" fill="#b5dec9"></circle>
+          </g>
+          <g stroke-linejoin="round" stroke="#cfe2d4" stroke-width="1.2">
+            <path d="m270 157 60 35v69l-60 36-60-36v-69z" fill="#1d302c"></path><path d="m210 192 60 35 60-35-60-35z" fill="#3f6660"></path>
+            <path d="m270 227 60-35v69l-60 36z" fill="#34504b"></path>
+            <path d="m210 192 60 35v70" fill="none"></path>
+            <g fill="#edaf96"><circle cx="270" cy="157" r="6"></circle><circle cx="210" cy="192" r="5"></circle><circle cx="330" cy="192" r="5"></circle><circle cx="270" cy="227" r="7"></circle><circle cx="210" cy="261" r="5"></circle><circle cx="330" cy="261" r="5"></circle><circle cx="270" cy="297" r="6"></circle></g>
+          </g>
+        </svg>
+        <figcaption><b>SCIGENAI</b><span>SHARED QUESTIONS · OPEN TOOLS</span></figcaption>
+      </figure>
+    </section>
+    <section class="shell projects" id="projects" aria-labelledby="project-title">
+      <p class="kicker">OUR PROJECTS</p>
+      <h2 id="project-title">Start with a field.</h2>
+      <article class="feature">
+        <div>
+          <p class="kicker">AI FOR MATERIALS</p>
+          <h3>Materials Discovery Atlas</h3>
+          <p>Explore the research behind material prediction, atomistic simulation, generative design, and autonomous experiments.</p>
+          <div class="actions"><a class="button primary" href="materials-atlas/">Open the Atlas</a><a class="button ghost" href="https://github.com/Sci-GenAI/materials-atlas">View source</a></div>
+        </div>
+        <div class="feature-art" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+      </article>
+    </section>
+    <section class="shell community" id="community" aria-labelledby="community-title">
+      <div><p class="kicker">BUILD IN THE OPEN</p><h2 id="community-title">Find your people.</h2></div>
+      <div><p>Bring a research question, share a resource, or suggest a project. You can find our Slack and WeChat groups through the community page, or contribute directly on GitHub.</p>
+        <div class="actions"><a class="button ghost" href="https://github.com/yanliang3612/MatSci-Radar#community">Slack &amp; WeChat</a><a class="button ghost" href="https://github.com/Sci-GenAI">GitHub organization</a></div></div>
+    </section>
+  </main>
+  <footer><div class="shell masthead"><a class="brand" href="/"><img src="mark.svg" width="32" height="32" alt="">SciGenAI</a><a href="https://github.com/Sci-GenAI/sci-genai.github.io">Website source</a></div></footer>
+</body>
+</html>
